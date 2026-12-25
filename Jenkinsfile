@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKERHUB_USER = 'your-dockerhub-username'
+        DOCKERHUB_USER = 'somesh2004'
         BACKEND_IMAGE  = "${DOCKERHUB_USER}/weather-backend"
         FRONTEND_IMAGE = "${DOCKERHUB_USER}/weather-frontend"
         IMAGE_TAG      = "${BUILD_NUMBER}"
