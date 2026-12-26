@@ -45,6 +45,7 @@ pipeline {
 
         stage('Deploy with Docker Compose') {
             steps {
+                sh 'cp /opt/weather.env ./backend/.env'
                 sh 'docker compose down'
                 sh 'docker compose up -d --build'
             }
